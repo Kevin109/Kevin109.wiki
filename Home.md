@@ -1,6 +1,6 @@
 ## 🌝 Overview
 
-This GitHub wiki serves as a hub for Rocktech-related embedded display configuration projects, curated and maintained by [[Kevin Zhang](https://github.com/Kevin109)](https://github.com/Kevin109). The repository focuses on Linux and Android-based device tree integration, with special attention to TFT LCD modules using MIPI-DSI, LVDS, RGB, and eDP interfaces.
+This GitHub wiki serves as a hub for Rocktech-related embedded display configuration projects, curated and maintained by [Kevin Zhang](https://github.com/Kevin109). The repository focuses on Linux and Android-based device tree integration, with special attention to TFT LCD modules using MIPI-DSI, LVDS, RGB, and eDP interfaces.
 
 Whether you're working on a custom HMI, an industrial panel PC, or an embedded board for smart home control, these resources will help you correctly configure screen timings, backlight control, I2C touch controllers, and BSP-level integration.
 
@@ -8,7 +8,7 @@ Whether you're working on a custom HMI, an industrial panel PC, or an embedded b
 
 ## 📚 Featured Repositories
 
-* **[[rocktech-tft-display-configs](https://github.com/Kevin109/rocktech-tft-display-configs)](https://github.com/Kevin109/rocktech-tft-display-configs)**
+* **[rocktech-tft-display-configs](https://github.com/Kevin109/rocktech-tft-display-configs)**
   A comprehensive collection of Linux kernel Device Tree overlays for various Rockchip-based boards and display modules, including:
 
   * RK070CU01 (1024x600 LVDS)
