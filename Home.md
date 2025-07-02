@@ -4,7 +4,7 @@ This wiki provides documentation and configuration guidelines for integrating Ro
 
 We currently focus on Rockchip-based platforms like RK3566, RK3576, and PX30, with support for RGB，eDP，MCU，MIPI-DSI and LVDS interface displays.
 
-For full display specs and custom design services, visit our [[industrial TFT display overview](https://www.rocktech.com.hk/industrial-tft-displays/)](https://www.rocktech.com.hk/industrial-tft-displays/).
+For full display specs and custom design services, visit our [industrial TFT display overview](https://www.rocktech.com.hk/industrial-tft-displays/).
 
 ---
 
@@ -28,8 +28,8 @@ Each supported display model has its own dedicated wiki page with specific confi
 We currently include configuration guides for the following panels:
 
 * **RK070CU01** — 7" 1024×600 LVDS display with capacitive touch
-* **RK050HR18** — 5" 720×1280 MIPI display with bonded touch
-* **RK101II09** — 10.1" high-brightness LVDS panel
+* **RK050HR18** — 5" 800×480 RGB display with bonded touch
+* **RK101HI34E** — 10.1" high-brightness LVDS panel
 * More models coming soon...
 
 You can find all configuration files and samples in the GitHub repo’s main directory:
