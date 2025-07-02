@@ -1,55 +1,63 @@
-## 🧭 Overview
+## 🌝 Overview
 
-This wiki provides documentation and configuration guidelines for integrating Rocktech TFT LCD displays into embedded Linux systems. Whether you're developing a custom HMI solution, an industrial device, or a smart control panel, this resource will help you correctly configure display parameters through Device Tree and driver settings.
+This GitHub wiki serves as a hub for Rocktech-related embedded display configuration projects, curated and maintained by [[Kevin Zhang](https://github.com/Kevin109)](https://github.com/Kevin109). The repository focuses on Linux and Android-based device tree integration, with special attention to TFT LCD modules using MIPI-DSI, LVDS, RGB, and eDP interfaces.
 
-We currently focus on Rockchip-based platforms like RK3566, RK3576, and PX30, with support for RGB，eDP，MCU，MIPI-DSI and LVDS interface displays.
-
-For full display specs and custom design services, visit our [industrial TFT display overview](https://www.rocktech.com.hk/industrial-tft-displays/).
+Whether you're working on a custom HMI, an industrial panel PC, or an embedded board for smart home control, these resources will help you correctly configure screen timings, backlight control, I2C touch controllers, and BSP-level integration.
 
 ---
 
-## 📦 What You'll Find Here
+## 📚 Featured Repositories
 
-This wiki is structured to help engineers navigate the steps required to configure Rocktech TFT modules:
+* **[[rocktech-tft-display-configs](https://github.com/Kevin109/rocktech-tft-display-configs)](https://github.com/Kevin109/rocktech-tft-display-configs)**
+  A comprehensive collection of Linux kernel Device Tree overlays for various Rockchip-based boards and display modules, including:
 
-* Device Tree examples for RGB，eDP，MIPI/DSI and LVDS displays
-* Backlight PWM configuration
-* Touch panel I2C driver integration
-* Display timings and resolution settings
-* Common troubleshooting tips
-* Links to compatible SBCs and SoCs
+  * RK070CU01 (1024x600 LVDS)
+  * RK050HR18 (800x480 RGB)
+  * RK101HI34E (10.1" LVDS High Brightness)
 
-Each supported display model has its own dedicated wiki page with specific configuration instructions.
+* **More repositories coming soon**: GPIO test tools, Qt-based HMI demos, and WiFi/LED/Touch diagnostic apps.
 
 ---
 
-## 📘 Supported Display Modules
+## 🧹 What You'll Find
 
-We currently include configuration guides for the following panels:
-
-* **RK070CU01** — 7" 1024×600 LVDS display with capacitive touch
-* **RK050HR18** — 5" 800×480 RGB display with bonded touch
-* **RK101HI34E** — 10.1" high-brightness LVDS panel
-* More models coming soon...
-
-You can find all configuration files and samples in the GitHub repo’s main directory:
-👉 [rocktech-tft-display-configs](https://github.com/Kevin109/rocktech-tft-display-configs)
+* Ready-to-use DTSI fragments for LVDS, MIPI, RGB panels
+* Backlight PWM and GPIO configurations
+* Touch panel I2C integration examples
+* Tips for tuning `display-timings`, `port`, `endpoint`, `pinctrl`
+* Compatible SoC: RK3566, PX30, RK3399, RK3588
+* Support for Android BSP and Linux Buildroot/Yocto systems
 
 ---
 
-## 🔗 Related Links
+## 🌐 External Resources
 
-* 🔹 **GitHub Home**
-  [https://github.com/Kevin109](https://github.com/Kevin109)
+To help you design and integrate industrial-grade TFT LCDs, you may find the following links useful:
 
-* 🔹 **Rocktech’s Custom Display Solutions**
-  [https://www.rocktech.com.hk/custom-tft-display/](https://www.rocktech.com.hk/custom-tft-display/)
+* 🔗 [Rocktech Custom Display Guide](https://www.rocktech.com.hk/custom-tft-display/)
+  Overview of cover lens, FPC, backlight and bonding options for custom LCD modules.
 
+* 🔗 [Rocktech TFT Display Configs](https://github.com/Kevin109/rocktech-tft-display-configs)
+  GitHub project containing all supported Device Tree configuration files.
+
+* 🔗 [Developer Profile & Links](https://linktr.ee/rocktech1)
+  A collection of social, project, and article links related to embedded SBC and display design.
 
 ---
 
-## 🙋 Need Help?
+## 🧠 For Developers
 
-If you have a question about display wiring, timing setup, or BSP integration for Rockchip boards, feel free to open an issue or start a discussion in this repo.
+If you're designing a board that integrates a custom display, you’ll often face challenges like:
 
-This wiki will be continuously updated to include more panel models, interface combinations, and tips for developers working on Linux- or Android-based display systems.
+* Timing mismatch due to incorrect `pixelclock`
+* Blank screen because of unconfigured endpoints
+* Backlight not enabled due to wrong PWM or GPIO mode
+* No touch response without I2C bindings
+
+This wiki provides documented solutions to these problems, saving time and ensuring successful board bring-up.
+
+---
+
+## 📩 Contact & Contribution
+
+Feel free to open Issues or Discussions in any of the linked repositories if you're working on display interfaces for Rockchip platforms. Contributions to the configuration projects are welcome!
